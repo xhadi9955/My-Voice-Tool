@@ -49,7 +49,7 @@ Run the full studio in Google Colab — no local GPU required.
 - **WhatsApp Channel:** [Join Channel](https://whatsapp.com/channel/0029VaqD2DjA2pL3ePkCRU0U)
 - **TikTok:** [@xhadi9955](https://www.tiktok.com/@xhadi9955)
 
-**Founder And CEO:** XH Clone Ai
+**Founder And CEO:** X HaDi
 
 ---
 
