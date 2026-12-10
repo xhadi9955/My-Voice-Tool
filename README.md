@@ -1,4 +1,4 @@
-# X HaDi — AI Voice Studio
+# XH Clone Ai — AI Voice Studio
 
 **Multilingual Text-to-Speech & Voice Cloning** powered by OmniVoice (600+ languages).
 
@@ -45,11 +45,11 @@ Run the full studio in Google Colab — no local GPU required.
 
 ## Support
 
-- **WhatsApp:** [0309-7535255](https://wa.me/923097535255)
+- **WhatsApp:** [+923359132595](https://wa.me/923359132595)
 - **WhatsApp Channel:** [Join Channel](https://whatsapp.com/channel/0029VaqD2DjA2pL3ePkCRU0U)
 - **TikTok:** [@xhadi9955](https://www.tiktok.com/@xhadi9955)
 
-**Founder And CEO:** X HaDi
+**Founder And CEO:** XH Clone Ai
 
 ---
 
@@ -59,4 +59,4 @@ Use voices responsibly. Only clone voices you have permission to use. This proje
 
 ---
 
-© 2026 X HaDi
+© 2026 XH Clone Ai
