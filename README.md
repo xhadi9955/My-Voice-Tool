@@ -1,4 +1,4 @@
-# X HaDi — AI Voice Studio
+# XH Clone Ai — AI Voice Studio
 
 **Multilingual Text-to-Speech & Voice Cloning** powered by OmniVoice (600+ languages).
 
@@ -59,4 +59,4 @@ Use voices responsibly. Only clone voices you have permission to use. This proje
 
 ---
 
-© 2026 X HaDi
+© 2026 XH Clone Ai
