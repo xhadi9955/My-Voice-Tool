@@ -5,7 +5,7 @@
 Run the full studio in Google Colab — no local GPU required.
 
 <p align="center">
-  <a href="https://colab.research.google.com/github/xhadi9955/My-Voice-Tool/blob/main/X_HADI_Colab.ipynb">
+  <a href="https://colab.research.google.com/github/xhadi9955/My-Voice-Tool/blob/xh-clone-ai-branding/X_HADI_Colab.ipynb">
     <img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"/>
   </a>
 </p>
@@ -27,7 +27,7 @@ Run the full studio in Google Colab — no local GPU required.
 
 ## Quick Start
 
-1. Click **[Open in Colab](https://colab.research.google.com/github/xhadi9955/My-Voice-Tool/blob/main/X_HADI_Colab.ipynb)**
+1. Click **[Open in Colab](https://colab.research.google.com/github/xhadi9955/My-Voice-Tool/blob/xh-clone-ai-branding/X_HADI_Colab.ipynb)**
 2. Runtime → Change runtime type → **GPU (T4)**
 3. Run **Step 1** (enter your registered Gmail)
 4. Run **Step 2** — wait 2–3 minutes on first run for model download
